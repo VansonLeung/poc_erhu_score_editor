@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #0f172a;
+  background-color: #f6f8fb;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #e8ecf5 0, transparent 35%),
+    radial-gradient(circle at 80% 0, #dbe6ff 0, transparent 30%),
+    #f6f8fb;
+  color: #0f172a;
+}
+
+a {
+  text-decoration: none;
+}
