@@ -2,6 +2,9 @@
 
 Vite + React (JavaScript) + TailwindCSS + DaisyUI scaffold for editing, previewing, exporting, and playing simplified Erhu scores (Jianpu).
 
+<img width="2053" height="1145" alt="image" src="https://github.com/user-attachments/assets/1140f70f-4f7c-45ad-b26b-4dbacba87c7f" />
+
+
 ### Quick start
 - Install deps: `npm install`
 - Dev server: `npm run dev`
