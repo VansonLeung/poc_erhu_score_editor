@@ -63,10 +63,12 @@ export class MidiPlayer {
         this.audioCtx = new (window.AudioContext || window.webkitAudioContext)()
         
         // 2. Load Worklet Processor
-        await this.audioCtx.audioWorklet.addModule('/spessasynth_processor.min.js')
+        // Use import.meta.env.BASE_URL to handle GitHub Pages subdirectory
+        const baseUrl = import.meta.env.BASE_URL || '/'
+        await this.audioCtx.audioWorklet.addModule(`${baseUrl}spessasynth_processor.min.js`)
         
         // 3. Fetch SoundFont
-        const response = await fetch('/FS_Erhu_v2.sf2')
+        const response = await fetch(`${baseUrl}FS_Erhu_v2.sf2`)
         if (!response.ok) throw new Error(`Failed to fetch SoundFont: ${response.statusText}`)
         const sfBuffer = await response.arrayBuffer()
 
